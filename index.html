@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Privacy Cleaner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="card">
+        <h1>URL Privacy Cleaner</h1>
+        <p>Remove tracking parameters while preserving functional URL parameters. Privacy-first, local only.</p>
+    </header>
+
+    <main class="card">
+        <input type="text" id="input-url" placeholder="Paste your URL here...">
+        <button id="btn-clean">Clean URL</button>
+        <button id="btn-clear">Clear</button>
+
+        <div style="margin-top: 20px;">
+            <label><input type="checkbox" id="chk-known" checked> Remove Known Tracking Parameters</label><br>
+            <label><input type="checkbox" id="chk-custom"> Remove Custom Parameters</label><br>
+            <input type="text" id="input-custom" placeholder="Custom parameters (comma separated)">
+            <input type="text" id="input-allow" placeholder="Parameters to preserve (comma separated)">
+        </div>
+    </main>
+
+    <section class="card">
+        <h3>Cleaned URL:</h3>
+        <p id="output-result" style="word-break: break-all; font-weight: bold;"></p>
+        <button id="btn-copy">Copy Clean URL</button>
+        <div id="output-report"></div>
+    </section>
+
+    <script src="js/tracking-rules.js"></script>
+    <script src="js/url-cleaner.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
